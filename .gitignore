@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build and cache
+
+.cache/
+
+# Logs
+npm-debug.log*
+
+logs/
+*.log
+
+# Environment & secrets
+.env
+.env.local
+.env.development
+.env.production
+
+# Editor
+
+.idea/
+.vscode/
+*.swp
